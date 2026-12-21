@@ -1,0 +1,28 @@
+# Local builds, caches and tools
+node_modules/
+dist/
+build/
+coverage/
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.log
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+# Local database files and backups
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+# OS files
+.DS_Store
+Thumbs.db

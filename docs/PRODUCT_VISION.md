@@ -4,11 +4,11 @@ Dellfinch AI Open ERP is an initiative of Dellfinch AI Technologies LLP, develop
 
 ## Objective
 
-Build one modular, internationally adaptable ERP platform for enterprise operations, healthcare and the entire pharmaceutical supply chain. The same project will serve as a real-world learning environment for requirements analysis, architecture, design, AI-assisted coding, testing and open-source collaboration.
+Build one modular, internationally adaptable ERP platform for healthcare organizations and the entire pharmaceutical supply chain, supported by common enterprise management capabilities. The same project will serve as a real-world learning environment for requirements analysis, architecture, design, AI-assisted coding, testing and open-source collaboration.
 
 ## Target users
 
-Enterprise businesses, retail chains, wholesalers, FMCG distributors, manufacturers, service organizations, hospitals, clinics, diagnostic centers, laboratories, pharmaceutical manufacturers, C&F agents, super stockists, distributors and pharmacies.
+Hospitals, clinics, diagnostic centres, laboratories, healthcare networks, pharmaceutical raw material suppliers, manufacturers, contract manufacturers, C&F agents, super stockists, distributors, wholesalers, retail and hospital pharmacies. Related medical device, surgical and healthcare supply organizations are proposed adjacent segments. See [Target customers](TARGET_CUSTOMERS.md).
 
 ## Principles
 

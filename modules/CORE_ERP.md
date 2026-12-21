@@ -1,5 +1,7 @@
 # Core ERP modules
 
+Shared enterprise services underpin the healthcare and pharmaceutical target industries; retail, wholesale and manufacturing functionality is retained to support pharmacy, distribution, manufacturing and related healthcare operations. This does not establish standalone general-industry products.
+
 ## Administration and masters
 
 Company, branch, warehouse, financial periods, users/RBAC, approval policies, sequences, audits, locks, master imports; item, category, brand, party, address, unit conversion, barcode, HSN/SAC and tax profile, prices, accounts and opening balances.

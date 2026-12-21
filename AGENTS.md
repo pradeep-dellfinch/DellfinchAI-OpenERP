@@ -4,7 +4,7 @@ This is Dellfinch AI Open ERP, a web-based open-source project by Dellfinch AI T
 
 - Follow the approved product scope and evidence-based milestone workflow. Read README, ROADMAP, requirements and relevant module/architecture documents before work.
 - Use English in training, code, documentation and prompts. Localize UI content as designed.
-- Do not develop restaurant or hospitality modules in current scope.
+- Primary target industries are healthcare and pharmaceuticals; shared ERP capabilities support these domains. Do not infer standalone general-industry product commitments or develop restaurant or hospitality modules in current scope. Read docs/TARGET_CUSTOMERS.md.
 - Multi-currency, company isolation, inventory/accounting consistency and both GST/non-GST configurations are fundamental.
 - Stack, detailed tenancy, clinical/regulated workflows and tax extensions require approved decisions before production implementation.
 - Do not invent statutory advice, compliance claims, test results or video URLs. Require qualified review for clinical, pharma, accounting and tax workflows.

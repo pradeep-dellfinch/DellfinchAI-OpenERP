@@ -8,6 +8,8 @@ Dellfinch AI Open ERP is a planned, modular, AI-enabled, open-source enterprise 
 
 ## Explore the project
 
+- [Current project status](PROJECT_STATUS.md)
+- [Live GitHub Project board](https://github.com/users/pradeep-dellfinch/projects/1/views/1)
 - [Product vision](docs/PRODUCT_VISION.md)
 - [Complete product scope](docs/PRODUCT_SCOPE.md)
 - [Functional and non-functional requirements](docs/REQUIREMENTS.md)

@@ -1,5 +1,7 @@
 # Requirements baseline
 
+Primary target industries: healthcare and pharmaceuticals. Shared ERP requirements support those industries; they are not separate general-industry commitments. See [Target customers](TARGET_CUSTOMERS.md) and the draft [Requirement gathering and analysis](REQUIREMENT_GATHERING.md) for scope, stakeholder questions and proposed acceptance scenarios. Existing F-series identifiers remain the authoritative high-level baseline pending formal SRS refinement.
+
 ## Functional requirements
 
 | ID | Requirement | Acceptance intent |

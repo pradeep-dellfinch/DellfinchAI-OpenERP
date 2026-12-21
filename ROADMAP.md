@@ -1,6 +1,6 @@
 # Development roadmap
 
-All phases are planned until evidence and maintainer approval establish completion. No release dates are committed.
+Healthcare and pharmaceuticals are the primary customer industries; CORE phases deliver the shared ERP foundation for those domains. All phases are planned until evidence and maintainer approval establish completion. No release dates are committed.
 
 | Phase | Deliverable | Acceptance gate |
 | --- | --- | --- |

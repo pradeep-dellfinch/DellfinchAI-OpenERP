@@ -1,6 +1,10 @@
-# Revised product scope
+# Product scope
 
-Baseline: 21 December 2026. User-confirmed requirements include a web ERP, GST and non-GST configurations, multi-currency, complete healthcare, entire pharmaceutical ecosystem, and exclusion of restaurant/hospitality for the present phase. Detailed requirements are planned, not implemented.
+Baseline: 21 December 2026. User-confirmed requirements include a web ERP, GST and non-GST configurations, multi-currency, complete healthcare, entire pharmaceutical ecosystem, and healthcare and pharmaceuticals as the primary target industries, and exclusion of restaurant/hospitality for the present phase. Detailed requirements are planned, not implemented.
+
+## Target customers
+
+See [Target customers](TARGET_CUSTOMERS.md) for the healthcare and pharmaceutical segments. Shared ERP services described below support these industries; they do not imply separate general-industry product commitments.
 
 ## Common ERP
 
@@ -34,4 +38,4 @@ Multi-company, branch, warehouse, financial year, currency. Configurable localiz
 
 ## Current exclusions
 
-Restaurant and hospitality industry modules. New scope changes require a documented decision. Do not infer a commitment to support every possible regulatory jurisdiction or workflow from this vision.
+Restaurant and hospitality industry modules. Standalone general retail, FMCG/wholesale, manufacturing and service-industry solutions are not current target industries; the underlying shared business capabilities remain in scope for healthcare and pharma. New scope changes require a documented decision. Do not infer a commitment to support every possible regulatory jurisdiction or workflow from this vision.

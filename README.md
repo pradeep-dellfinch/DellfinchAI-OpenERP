@@ -2,7 +2,7 @@
 
 **An initiative by Dellfinch AI Technologies LLP**
 
-Dellfinch AI Open ERP is a planned, modular, AI-enabled, open-source enterprise resource planning platform for Indian and international organizations. It will integrate financial management, commerce, inventory, manufacturing, healthcare and the complete pharmaceutical supply chain.
+Dellfinch AI Open ERP is a planned, modular, AI-enabled, open-source enterprise resource planning platform for healthcare and pharmaceutical organizations in India and international markets. Shared ERP services for finance, sales, purchasing, inventory, manufacturing, people and assets underpin the healthcare and pharmaceutical ecosystems.
 
 **Status: Planning and architecture.** This repository contains the initial product and development baseline; it is not yet a production-ready application or a validated clinical, pharmaceutical or tax system.
 
@@ -10,6 +10,8 @@ Dellfinch AI Open ERP is a planned, modular, AI-enabled, open-source enterprise 
 
 - [Product vision](docs/PRODUCT_VISION.md)
 - [Complete product scope](docs/PRODUCT_SCOPE.md)
+- [Target customers](docs/TARGET_CUSTOMERS.md)
+- [Requirement gathering and analysis](docs/REQUIREMENT_GATHERING.md)
 - [Functional and non-functional requirements](docs/REQUIREMENTS.md)
 - [Industry coverage](docs/INDUSTRY_COVERAGE.md)
 - [Core ERP modules](modules/CORE_ERP.md)
@@ -36,7 +38,7 @@ Dellfinch AI Open ERP is a planned, modular, AI-enabled, open-source enterprise 
 
 - A web-based, responsive ERP with multi-company, multi-branch, multi-warehouse, multi-currency and localization capabilities.
 - GST and non-GST configurations; extensible country-specific tax support.
-- Healthcare and end-to-end pharmaceutical management are strategic industry solutions.
+- Healthcare and the entire pharmaceutical ecosystem are the primary target industries. General retail, wholesale, manufacturing and service capabilities remain shared ERP foundations, not standalone industry targets. Related medical device and healthcare supply segments are subject to scope validation.
 - Restaurant and hospitality are excluded from the current scope.
 - Accounting, inventory and commercial postings share consistent transactional controls.
 - AI supports development and business workflows; human review is required for sensitive, financial, clinical and regulatory decisions.

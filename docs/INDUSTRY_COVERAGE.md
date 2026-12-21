@@ -1,18 +1,16 @@
 # Industry coverage
 
-| Industry | Status in planned scope |
+| Industry | Planned positioning |
 | --- | --- |
-| General retail and barcode billing | Included |
-| Wholesale, FMCG and distribution | Included |
-| General manufacturing | Included |
-| Service industries | Included |
-| Pharmaceutical raw materials and manufacturing | Included |
-| Contract manufacturing and pharma quality | Included |
-| Pharmaceutical C&F, stockists and distribution | Included |
-| Retail and hospital pharmacy | Included |
-| Clinics and hospitals | Included |
-| Diagnostics, laboratory and radiology | Included |
+| Healthcare: hospitals, clinics and healthcare networks | Primary target |
+| Healthcare: diagnostic centres, laboratories and radiology | Primary target |
+| Pharmaceutical raw materials, APIs and manufacturing | Primary target |
+| Pharmaceutical contract manufacturing and quality | Primary target |
+| Pharmaceutical C&F agents, stockists, wholesale and distribution | Primary target |
+| Pharmaceutical retail and hospital pharmacies | Primary target |
+| Medical devices, surgical and healthcare supplies | Proposed adjacent segment; validate detailed scope |
+| General retail, wholesale/FMCG, manufacturing and services | Shared ERP capabilities only; not standalone target industries |
 | Restaurant | Out of current scope |
 | Hospitality | Out of current scope |
 
-Included means a planned development target, not currently available features. Regulated and country-specific workflows require specialist review and acceptance.
+See [Target customers](TARGET_CUSTOMERS.md) for detailed segments and [Product scope](PRODUCT_SCOPE.md) for shared functionality. Planned scope does not mean available or validated functionality. Regulated and country-specific workflows require specialist review and acceptance.

@@ -12,3 +12,5 @@ This is Dellfinch AI Open ERP, a web-based open-source project by Dellfinch AI T
 - Preserve unrelated work; never force push, delete data, change licenses or deploy to production without explicit approval.
 - Use authoritative server-side authorization, atomic posting, audit, controlled reversals, concurrency protections and independent reconciliation.
 - Work one approved issue/milestone at a time. Run relevant tests; document evidence, limitations, decisions and GO/NO-GO. Stop for review before next milestone.
+
+- Follow [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Use a focused branch and PR for routine changes; do not directly change protected main, bypass review, or grant access. Code owners and module maintainers are listed in MAINTAINERS.md.

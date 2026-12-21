@@ -25,7 +25,11 @@ Dellfinch AI Open ERP is a planned, modular, AI-enabled, open-source enterprise 
 - [AI development prompts](prompts/README.md)
 - [Testing and acceptance](tests/README.md)
 - [Contributing](CONTRIBUTING.md)
+- [Contributor onboarding](docs/CONTRIBUTOR_ONBOARDING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
 - [Governance](GOVERNANCE.md)
+- [Maintainers and module ownership](MAINTAINERS.md)
+- [Contributor recognition](docs/CONTRIBUTOR_RECOGNITION.md)
 - [Trademark policy proposal](TRADEMARK.md)
 
 ## Project principles
@@ -43,3 +47,7 @@ Dellfinch AI Open ERP is a planned, modular, AI-enabled, open-source enterprise 
 The repository contains the [GNU General Public License version 3](LICENSE). See the license itself. Branding and trademark policy are separate; the draft is for maintainer review.
 
 Do not upload customer records, credentials, real patient data, proprietary third-party material or existing private ERP code without an explicit rights and privacy review.
+
+## Join the community
+
+Browse [issues](https://github.com/pradeep-dellfinch/DellfinchAI-OpenERP/issues), select an approved task or propose an improvement, fork the repository, and open a pull request against `main`. Developers, designers, testers, documentation contributors and domain specialists are welcome. Public contributors do not need write access to the official repository. Review and acceptance remain with the authorized maintainers.
